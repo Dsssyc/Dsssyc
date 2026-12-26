@@ -1,0 +1,6 @@
+wordmark_svg = "brand/wordmark.svg"
+ribbons = [
+  "SPATIAL COMPUTING  //  FLOW VISUALIZATION",
+  "MULTI-AGENT SYSTEMS  //  GRAPHICS",
+]
+character = "01_gemini"
