@@ -1,0 +1,7 @@
+.hilo/
+.DS_Store
+.cache/
+github-profile/
+local/
+brand.local/
+profile.local.toml
