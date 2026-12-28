@@ -36,7 +36,9 @@ jobs:
           character: "01_gemini"
           output: assets/constructivist_profile.svg
           signature_output: "_site/signature.svg,_site/signature.png"
-          signature_dark_output: "_site/signature-dark.svg"
+          signature_dark_output: "_site/signature-dark.svg,_site/signature-dark.png"
+          identity_signature_output: "_site/signature-lite.svg"
+          identity_signature_dark_output: "_site/signature-lite-dark.svg"
 
       - name: Write GitHub Pages signature preview index
         run: |
