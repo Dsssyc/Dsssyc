@@ -1,6 +1,7 @@
 wordmark_svg = "brand/wordmark.svg"
 ribbons = [
-  "SPATIAL COMPUTING  //  FLOW VISUALIZATION",
+  "SPATIAL COMPUTING  //  GEO-VISUALIZATION",
   "MULTI-AGENT SYSTEMS  //  GRAPHICS",
 ]
 character = "01_gemini"
+quality = 50
